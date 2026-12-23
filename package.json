@@ -1,0 +1,24 @@
+{
+  "name": "repro-agent",
+  "version": "0.1.0",
+  "description": "Repro Agent: an AI agent that reads a Jira issue's steps to reproduce and tries them with Playwright to check whether the bug reproduces.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "dotenv": "^18.0.10",
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
