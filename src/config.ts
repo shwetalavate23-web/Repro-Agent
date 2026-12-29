@@ -13,4 +13,5 @@ export const config = {
   jiraBaseUrl: required("JIRA_BASE_URL").replace(/\/$/, ""), // drop trailing slash
   jiraEmail: required("JIRA_EMAIL"),
   jiraToken: required("JIRA_API_TOKEN"),
+  appUrl: required("APP_URL"),
 };
